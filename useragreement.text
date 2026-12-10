@@ -1,0 +1,184 @@
+================================================================================
+TERMS OF USE & END-USER LICENSE AGREEMENT (EULA) — AR ROOM SCAN
+================================================================================
+Effective Date: 2026-12-10
+Terms of Use (EULA) URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/useragreement.txt
+Privacy Policy URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/privacypolicy.txt
+Developer Support Contact: asdqwe688812@163.com
+================================================================================
+
+
+1. ACCEPTANCE OF TERMS & ACKNOWLEDGEMENT
+--------------------------------------------------------------------------------
+By downloading, installing, or using AR Room Scan ("the App" or "Licensed
+Application"), you ("End-User") agree to be bound by these Terms of Use ("Terms"
+or "EULA") and our Privacy Policy:
+https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/privacypolicy.txt
+
+Acknowledgement (Apple Schedule 2, Section 3.2): You and the Developer
+acknowledge that this EULA is concluded strictly between you and the independent
+Developer of AR Room Scan (contact: asdqwe688812@163.com) only, and NOT with
+Apple Inc. ("Apple"). The Developer, not Apple, is solely responsible for the
+Licensed Application and the content thereof.
+
+
+2. SCOPE OF LICENSE
+--------------------------------------------------------------------------------
+Subject to your compliance with these Terms and the Usage Rules set forth in the
+Apple Media Services Terms and Conditions, the Developer grants you a limited,
+non-exclusive, non-transferable, revocable license to download and use the
+Licensed Application for personal, lawful purposes on any Apple-branded iOS
+Products that you own or control.
+
+
+3. AUXILIARY REFERENCE TOOL & NO-GUARANTEE DISCLAIMER
+--------------------------------------------------------------------------------
+(1) Manual Inspection Reference Only:
+    The App is an auxiliary physical, optical, and local wireless inspection
+    aid. All outputs—including optical reflection markers, AR wall coverage
+    grids, Approach Guard alerts, Wi-Fi/Bluetooth device lists, hotspot text
+    matches, magnetic readings, audio frequency spectra, and door motion
+    triggers—are objective reference indicators intended solely to assist your
+    own manual physical inspection.
+
+(2) No Confirmation or Guarantee:
+    THE APP DOES NOT CONFIRM THE PRESENCE OR ABSENCE OF HIDDEN CAMERAS,
+    MICROPHONES, RECORDERS, OR TRACKING DEVICES, AND PROVIDES NO GUARANTEE OR
+    CERTIFICATION REGARDING ANY ROOM, PROPERTY, VEHICLE, OR WORKSPACE.
+    Powered-off, non-networked, optically shielded, or concealed devices may not
+    produce signals detectable by smartphone hardware.
+
+(3) Technical & Physical Boundaries:
+    - AR Room Scan visually marks wall zones you have swept with your camera to
+      reduce overlooked blind spots; it does not see through walls or
+      automatically detect hidden lenses behind surfaces.
+    - Approach & Behind-You Guard operates only while the App remains open in
+      the active foreground with an unobstructed camera line of sight and
+      sufficient ambient lighting.
+    - Acoustic Voice Shield generates local ambient masking sound to reduce
+      nearby speech intelligibility; it cannot prevent or detect through-wall or
+      electronic eavesdropping.
+    - Overnight Door Alarm is an auxiliary travel motion alert and is not a
+      certified intrusion alarm, physical lock, or life-safety device.
+
+
+4. LAWFUL & AUTHORIZED USE RESTRICTIONS
+--------------------------------------------------------------------------------
+You agree to use the App strictly in compliance with all applicable laws:
+- Authorized Networks Only: You may run local Wi-Fi discovery and network checks
+  strictly on networks you own or have explicit permission to use (such as your
+  home network or a guest network provided for your stay). Unauthorized scanning
+  or probing of third-party networks is strictly prohibited.
+- Respect for Others' Privacy: You must never use the App to stalk, surveil,
+  harass, record, or photograph any person without lawful consent.
+- Sensitive Public Spaces & Shutter Laws: Using photo/video capture or visual
+  monitoring in public fitting rooms, restrooms, locker rooms, spas, or clinics
+  is strictly prohibited and disabled in the App. You must comply with all
+  mandatory regional regulations governing camera shutter sounds.
+
+
+5. AUTO-RENEWABLE SUBSCRIPTIONS, FREE TRIALS, BILLING & RIGHT OF WITHDRAWAL
+--------------------------------------------------------------------------------
+Certain features and unlimited inspection sessions in the App require an
+optional "Pro" auto-renewable subscription ("Weekly Pro" and "Annual Pro"):
+
+(1) Billing: Payment is charged to your Apple Account (Apple ID) upon
+    confirmation of purchase, or at the conclusion of an eligible free trial
+    period if offered. Local currency prices are displayed dynamically inside
+    the App via StoreKit prior to purchase.
+(2) Automatic Renewal: Subscriptions renew automatically unless auto-renew is
+    turned off at least 24 hours before the end of the current billing period.
+    Your account will be charged for renewal within 24 hours prior to the end of
+    the current period.
+(3) Management & Cancellation: You may manage or cancel your subscription at any
+    time in iOS Settings > Apple Account (Apple ID) > Subscriptions. Deleting
+    the App does not automatically cancel an active subscription.
+(4) Free Trials & Refunds: Any unused portion of a free trial period, if
+    offered, is forfeited when you purchase a subscription. All billing and
+    refund requests are handled directly by Apple at:
+    https://reportaproblem.apple.com
+(5) EEA / EU & UK Consumers — 14-Day Statutory Right of Withdrawal:
+    If you are a consumer residing in the European Economic Area (EEA), European
+    Union, or the United Kingdom, any applicable 14-day statutory right of
+    withdrawal (cooling-off period) for digital subscriptions purchased through
+    the App Store is administered directly by Apple, as the merchant of record,
+    in accordance with the Apple Media Services Terms and Conditions. You may
+    exercise withdrawal and request a refund through Apple Support or at
+    https://reportaproblem.apple.com.
+
+
+6. MANDATORY APPLE APP STORE EULA TERMS (SCHEDULE 2, SECTION 3.2)
+--------------------------------------------------------------------------------
+(1) Maintenance and Support: The Developer is solely responsible for providing
+    any maintenance and support services for the Licensed Application as
+    required under applicable law. You and the Developer acknowledge that Apple
+    has no obligation whatsoever to furnish any maintenance and support services
+    with respect to the Licensed Application.
+(2) Warranty: To the maximum extent permitted by applicable law, the Licensed
+    Application is provided "AS IS" and "AS AVAILABLE." In the event of any
+    failure of the Licensed Application to conform to any applicable statutory
+    warranty that cannot be disclaimed, you may notify Apple, and Apple will
+    refund the purchase price (if any) for the Licensed Application to you; to
+    the maximum extent permitted by applicable law, Apple will have no other
+    warranty obligation whatsoever with respect to the Licensed Application, and
+    any other claims, losses, liabilities, damages, costs, or expenses
+    attributable to any failure to conform to any warranty will be the
+    Developer's sole responsibility.
+(3) Product Claims: You and the Developer acknowledge that the Developer, not
+    Apple, is responsible for addressing any claims of yours or any third party
+    relating to the Licensed Application or your possession and/or use of the
+    Licensed Application, including, but not limited to: (i) product liability
+    claims; (ii) any claim that the Licensed Application fails to conform to any
+    applicable legal or regulatory requirement; and (iii) claims arising under
+    consumer protection, privacy, or similar legislation.
+(4) Intellectual Property Rights: You and the Developer acknowledge that, in the
+    event of any third-party claim that the Licensed Application or your
+    possession and use of that Licensed Application infringes that third party's
+    intellectual property rights, the Developer, not Apple, will be solely
+    responsible for the investigation, defense, settlement, and discharge of any
+    such intellectual property infringement claim.
+(5) Legal Compliance (Export & Sanctions): You represent and warrant that (i)
+    you are not located in a country that is subject to a U.S. Government
+    embargo, or that has been designated by the U.S. Government as a "terrorist
+    supporting" country; and (ii) you are not listed on any U.S. Government list
+    of prohibited or restricted parties.
+(6) Third-Party Beneficiary: You and the Developer acknowledge and agree that
+    Apple, and Apple's subsidiaries, are third-party beneficiaries of this EULA,
+    and that, upon your acceptance of the terms and conditions of this EULA,
+    Apple will have the right (and will be deemed to have accepted the right) to
+    enforce this EULA against you as a third-party beneficiary thereof.
+
+
+7. INTELLECTUAL PROPERTY & TRADEMARK ATTRIBUTION NOTICE
+--------------------------------------------------------------------------------
+All original code, visual layouts, 3D visuals, synthesized audio textures,
+icons, and documentation in the App are protected by copyright and intellectual
+property laws. You may not copy, modify, reverse-engineer, decompile, or
+redistribute the App.
+
+Trademark Attribution: Apple, iPhone, iOS, App Store, and StoreKit are
+trademarks of Apple Inc., registered in the U.S. and other countries and
+regions. Wi-Fi is a trademark of Wi-Fi Alliance. Bluetooth is a registered
+trademark of Bluetooth SIG, Inc. AR Room Scan is an independent utility and is
+not affiliated with, sponsored by, or endorsed by Apple Inc., Wi-Fi Alliance, or
+Bluetooth SIG, Inc.
+
+
+8. LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+RELIANCE DAMAGES ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE
+THE APP OR ANY INSPECTION READING OR ALERT.
+
+
+9. DEVELOPER CONTACT INFORMATION
+--------------------------------------------------------------------------------
+All end-user questions, complaints, or claims with respect to the Licensed
+Application should be directed to:
+
+Independent Developer — AR Room Scan
+Email: asdqwe688812@163.com
+Privacy Policy: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/privacypolicy.txt
+Terms of Use (EULA): https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/useragreement.txt
+================================================================================

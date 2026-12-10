@@ -1,0 +1,131 @@
+================================================================================
+PRIVACY POLICY — AR ROOM SCAN
+================================================================================
+Effective Date: 2026-12-10
+Privacy Policy URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/privacypolicy.txt
+Terms of Use (EULA) URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/useragreement.txt
+Developer Support Contact: asdqwe688812@163.com
+================================================================================
+
+SUMMARY OF ZERO DATA COLLECTION
+AR Room Scan ("the App") processes camera frames, AR spatial geometry, wireless
+subnet discovery, motion sensor readings, and acoustic spectra strictly locally
+on your device. We do not collect, upload, store on external servers, sell, or
+share your personal data, inspection logs, photos, video clips, or audio signals.
+
+
+1. OVERVIEW & DATA NOT COLLECTED COMMITMENT
+--------------------------------------------------------------------------------
+The App is operated by the independent developer of AR Room Scan (contactable at
+asdqwe688812@163.com) as a local on-device spatial, optical, wireless, and
+physical inspection utility.
+
+- No Account Required: You do not need to create an account or provide your
+  name, phone number, or email address to use the App.
+- Zero Third-Party Trackers: The App integrates zero third-party analytics SDKs,
+  zero advertising SDKs, and zero external crash-reporting trackers.
+- App Store Privacy Label: Consistent with Apple App Privacy disclosures, our
+  data collection classification is "Data Not Collected."
+
+
+2. DEVICE PERMISSIONS & STRICTLY ON-DEVICE PROCESSING
+--------------------------------------------------------------------------------
+System permissions are requested only when you open a corresponding feature, and
+all data is processed locally on your device:
+
+(1) Camera & AR Spatial Tracking
+    - Used locally for optical reflection inspection, darkroom infrared light
+      checks, 3x mirror gap alignment, live AR wall coverage visualization, and
+      user-initiated UTC time-stamped reference photos or 15-second silent clips.
+    - Approach & Behind-You Guard: Uses on-device computer vision in real time
+      while the screen is active in the foreground to detect when a person
+      enters unobstructed camera view. Zero photos, frames, or video recordings
+      are ever saved or transmitted during Approach Guard sessions.
+
+(2) Local Network & Optional Location
+    - Local Network access is used solely on your device to discover active
+      devices on your currently connected Wi-Fi subnet and run the 3-second
+      unplug signal check.
+    - Optional Location permission is used only locally to inspect the current
+      Wi-Fi network name (SSID) and encryption status and to compare repeat room
+      check-ins. GPS coordinates are never transmitted or stored remotely.
+    - At app launch, basic network reachability is checked locally so local
+      network inspection modules and Apple StoreKit subscription entitlement
+      synchronization can operate properly.
+
+(3) Bluetooth
+    - Used in the foreground to measure nearby wireless peripheral signal
+      strength (RSSI) for proximity and direction-finding assistance.
+
+(4) Microphone
+    - Processed strictly in real-time volatile memory to visualize 18-22 kHz
+      high-frequency audio spectra, sample a 3-second average ambient decibel
+      level for acoustic voice-masking calibration, and monitor door-knock
+      amplitude envelopes in Door Alarm mode. No voice or audio files are ever
+      recorded or stored.
+
+(5) Motion Sensors & Biometric Privacy Lock
+    - Gyroscope, accelerometer, and magnetometer readings are processed locally.
+    - Optional Privacy Lock invokes system authentication (LocalAuthentication:
+      biometrics or device passcode). The App never accesses biometric data.
+
+(6) Photo Library (Add-Only)
+    - Used only when you explicitly tap "Save to Photos" to export a watermarked
+      reference image. The App cannot read your existing Photo Library.
+
+
+3. LOCAL STORAGE, BACKUP EXCLUSION & SENSITIVE SPACE SAFEGUARDS
+--------------------------------------------------------------------------------
+- Local Vault Excluded from Cloud Backups: Saved inspection sessions, room pin
+  maps, and reference media are stored inside your device's protected local app
+  sandbox (LocalVault/) using iOS file protection (completeUnlessOpen) and are
+  marked excluded from cloud backups (isExcludedFromBackup = true).
+- Dual-Copy Reference Integrity: When you take a reference photo in permitted
+  scenarios, the App stores a UTC time-stamped copy alongside an unmodified raw
+  file with a local SHA-256 hash. Only watermarked copies can be exported to the
+  system Photos library.
+- Sensitive Public Space Restrictions: In fitting room/restroom, gym/spa/locker
+  room, and clinic changing scenarios, photo capture, video recording,
+  screenshots, and visual Approach Guard are automatically disabled.
+
+
+4. DATA RETENTION & ONE-TAP DELETION
+--------------------------------------------------------------------------------
+All local records remain solely on your device until you choose to delete them:
+- Delete individual sessions or media items inside the "History" tab;
+- Permanently wipe all local records and media at once via "Settings > Delete
+  All Local History & Photos"; or
+- Uninstall the App from iOS, which immediately deletes its local sandbox.
+
+
+5. SUBSCRIPTIONS & APPLE STOREKIT
+--------------------------------------------------------------------------------
+Optional auto-renewable subscriptions ("Weekly Pro" and "Annual Pro") are billed
+and processed directly by Apple through StoreKit under the Apple Privacy Policy.
+We never receive or store your payment card numbers or billing address.
+
+
+6. INTERNATIONAL PRIVACY RIGHTS (GDPR / UK GDPR / CCPA / LGPD / APPI / PIPA)
+--------------------------------------------------------------------------------
+Because no personal data is collected, transmitted to, or stored on developer
+servers, you retain direct physical possession and control of all local records
+on your device at all times (including access, export, and instant deletion).
+If you contact us voluntarily by email (asdqwe688812@163.com), your email
+address and message are used solely to reply to your support inquiry and are
+deleted upon request.
+
+Children's Privacy: The App is a general utility not directed at children under
+13 (or the minimum applicable age in your jurisdiction), and we do not knowingly
+collect personal information from children.
+
+
+7. POLICY UPDATES & CONTACT INFORMATION
+--------------------------------------------------------------------------------
+We may update this Privacy Policy to reflect product or regulatory updates and
+will revise the Effective Date at the top of this document.
+
+Support & Privacy Contact: asdqwe688812@163.com
+Privacy Policy URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/privacypolicy.txt
+Terms of Use (EULA) URL: https://raw.githubusercontent.com/asdqwe688812/roomcheck/refs/heads/main/useragreement.txt
+================================================================================
+

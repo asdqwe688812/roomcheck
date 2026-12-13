@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AR Room Scan - Travel Safety | Hotel Sweep &amp; Overnight Guard</title>
+  <meta name="description" content="Sweep rooms with 360° AR coverage and panorama mapping, get behind-you approach alerts at desks, check Wi-Fi &amp; lens reflections, and arm an overnight door alarm.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://asdqwe688812.github.io/roomcheck/">
+  <link rel="icon" type="image/png" href="images/app-icon.png">
+  <link rel="apple-touch-icon" href="images/app-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AR Room Scan - Travel Safety">
+  <meta property="og:description" content="Hotel Sweep &amp; Overnight Guard — 360° AR coverage, Behind-You Approach Guard, Wi-Fi &amp; lens inspection, and bedside Door Alarm for iPhone.">
+  <meta property="og:url" content="https://asdqwe688812.github.io/roomcheck/">
+  <meta property="og:image" content="https://asdqwe688812.github.io/roomcheck/images/01_ar_room.jpg">
+  <style>
+    :root {
+      --bg: #f4f8f9;
+      --bg-mesh-1: rgba(13, 148, 136, 0.10);
+      --bg-mesh-2: rgba(2, 132, 199, 0.09);
+      --surface: #ffffff;
+      --surface-subtle: #f7fafb;
+      --surface-elevated: #ffffff;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --brand: #0d7a6f;
+      --brand-bright: #10b981;
+      --brand-blue: #0284c7;
+      --brand-soft: rgba(13, 122, 111, 0.09);
+      --brand-border: rgba(13, 122, 111, 0.24);
+      --warn: #b45309;
+      --warn-soft: rgba(217, 119, 6, 0.08);
+      --warn-border: rgba(217, 119, 6, 0.26);
+      --nav-bg: rgba(244, 248, 249, 0.84);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 56px rgba(15, 23, 42, 0.14);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080d11;
+        --bg-mesh-1: rgba(20, 184, 166, 0.14);
+        --bg-mesh-2: rgba(14, 165, 233, 0.11);
+        --surface: #111820;
+        --surface-subtle: #16202a;
+        --surface-elevated: #18232e;
+        --text: #f1f5f9;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #22303e;
+        --border-strong: #334658;
+        --brand: #2dd4bf;
+        --brand-bright: #34d399;
+        --brand-blue: #38bdf8;
+        --brand-soft: rgba(45, 212, 191, 0.12);
+        --brand-border: rgba(45, 212, 191, 0.28);
+        --warn: #fbbf24;
+        --warn-soft: rgba(251, 191, 36, 0.10);
+        --warn-border: rgba(251, 191, 36, 0.28);
+        --nav-bg: rgba(8, 13, 17, 0.84);
+        --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+        --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+        --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.56);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 82px;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% -5%, var(--bg-mesh-1), transparent 65%),
+        radial-gradient(ellipse 70% 45% at 88% 4%, var(--bg-mesh-2), transparent 65%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+      transition: opacity 0.15s ease, color 0.15s ease;
+    }
+
+    a:hover {
+      opacity: 0.86;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 15.5px;
+      letter-spacing: -0.015em;
+    }
+
+    .brand:hover {
+      opacity: 1;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      box-shadow: 0 2px 8px rgba(13, 122, 111, 0.28);
+      flex-shrink: 0;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-anchors {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .nav-anchors a {
+      color: var(--text-secondary);
+      font-size: 14px;
+      font-weight: 550;
+    }
+
+    .nav-anchors a:hover {
+      color: var(--text);
+      opacity: 1;
+    }
+
+    .nav-legal {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-legal a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 5px 11px;
+      border-radius: 7px;
+      white-space: nowrap;
+    }
+
+    .nav-legal a:hover {
+      background: var(--brand-soft);
+      color: var(--brand);
+      opacity: 1;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 44px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+      color: var(--brand);
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      margin-bottom: 18px;
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand-bright);
+      box-shadow: 0 0 0 3px var(--brand-soft);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(34px, 4.8vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(120deg, var(--brand) 0%, var(--brand-blue) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 16px;
+      font-size: clamp(18px, 2.2vw, 22px);
+      font-weight: 650;
+      color: var(--text);
+      letter-spacing: -0.015em;
+    }
+
+    .hero-promo {
+      margin: 0 0 14px;
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .hero-lead {
+      margin: 0 0 26px;
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--text-muted);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 1;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0b6e64, #0284c7);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(11, 110, 100, 0.28);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--brand-border);
+      background: var(--surface-subtle);
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 550;
+      color: var(--text-secondary);
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .trust-item svg {
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+
+    /* Hero Showcase */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 12px 0;
+    }
+
+    .hero-deck {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      height: 540px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .deck-card {
+      position: absolute;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.25s ease;
+    }
+
+    .deck-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .deck-card.left {
+      width: 205px;
+      left: 0;
+      top: 52px;
+      transform: rotate(-7deg);
+      opacity: 0.92;
+      z-index: 1;
+    }
+
+    .deck-card.right {
+      width: 205px;
+      right: 0;
+      top: 64px;
+      transform: rotate(7deg);
+      opacity: 0.92;
+      z-index: 1;
+    }
+
+    .deck-card.center {
+      width: 256px;
+      z-index: 3;
+      border: 2px solid var(--brand-border);
+    }
+
+    .hero-deck:hover .deck-card.left {
+      transform: rotate(-9deg) translateX(-8px);
+    }
+
+    .hero-deck:hover .deck-card.right {
+      transform: rotate(9deg) translateX(8px);
+    }
+
+    .hero-deck:hover .deck-card.center {
+      transform: translateY(-4px);
+    }
+
+    /* Section Headings */
+    section.block {
+      padding: 52px 0;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3.4vw, 34px);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      font-weight: 780;
+    }
+
+    .section-head p {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Screenshots Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .shot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .shot-media {
+      display: block;
+      position: relative;
+      background: var(--surface-subtle);
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .shot-media img {
+      width: 100%;
+      aspect-ratio: 1320 / 2868;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .shot-card:hover .shot-media img {
+      transform: scale(1.015);
+    }
+
+    .shot-caption {
+      padding: 16px 18px 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .shot-step {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand);
+      margin-bottom: 4px;
+    }
+
+    .shot-caption h3 {
+      margin: 0 0 5px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .shot-caption p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 26px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .feature-card.wide {
+      grid-column: 1 / -1;
+    }
+
+    .feature-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      color: var(--brand);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-card h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 720;
+      letter-spacing: -0.015em;
+    }
+
+    .feature-card ul {
+      margin: 0;
+      padding-left: 19px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    .feature-card li {
+      margin-bottom: 10px;
+    }
+
+    .feature-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-card strong {
+      color: var(--text);
+    }
+
+    /* Privacy & Responsible Design */
+    .privacy-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 34px 34px 30px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .privacy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .privacy-tile {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .privacy-tile h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .privacy-tile p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .disclaimer-box {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+    }
+
+    .disclaimer-title {
+      font-size: 12.5px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--warn);
+      margin: 0 0 6px;
+    }
+
+    .disclaimer-box p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    /* Support & Subscriptions */
+    .support-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .panel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-card h3 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: 720;
+      letter-spacing: -0.015em;
+    }
+
+    .panel-card p {
+      margin: 0 0 12px;
+      font-size: 14.8px;
+      color: var(--text-secondary);
+    }
+
+    .panel-card ul {
+      margin: 0 0 16px;
+      padding-left: 19px;
+      font-size: 14.8px;
+      color: var(--text-secondary);
+    }
+
+    .panel-card li {
+      margin-bottom: 10px;
+    }
+
+    .contact-strip {
+      display: grid;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+
+    .contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 12px;
+    }
+
+    .contact-line span {
+      color: var(--text-muted);
+      font-weight: 550;
+    }
+
+    .contact-line a {
+      font-weight: 650;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    details.faq-item summary {
+      cursor: pointer;
+      font-size: 14.8px;
+      font-weight: 650;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--brand);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item p {
+      margin: 10px 0 0;
+      font-size: 14.2px;
+      line-height: 1.62;
+      color: var(--text-secondary);
+    }
+
+    /* Lightbox Dialog */
+    dialog.lightbox {
+      border: none;
+      padding: 0;
+      background: transparent;
+      max-width: min(92vw, 460px);
+      max-height: 92vh;
+      overflow: visible;
+    }
+
+    dialog.lightbox::backdrop {
+      background: rgba(8, 13, 17, 0.80);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .lightbox-inner {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 82vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .lightbox-close {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+      padding: 30px 0 48px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13.8px;
+      color: var(--text-muted);
+    }
+
+    .footer-trademark {
+      margin: 18px 0 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.2px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .gallery-note {
+      margin: 14px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      font-weight: 550;
+    }
+
+    .footer-links a:hover {
+      color: var(--brand);
+      opacity: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-deck {
+        height: 490px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .privacy-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 16px;
+      }
+
+      .nav-anchors {
+        display: none;
+      }
+
+      .container {
+        padding: 0 16px;
+      }
+
+      .hero {
+        padding: 28px 0 24px;
+      }
+
+      .hero-deck {
+        height: auto;
+        max-width: 300px;
+      }
+
+      .deck-card.left,
+      .deck-card.right {
+        display: none;
+      }
+
+      .deck-card.center {
+        position: relative;
+        width: 100%;
+      }
+
+      section.block {
+        padding: 36px 0;
+      }
+
+      .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 14px;
+        padding-bottom: 10px;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .shot-card {
+        flex: 0 0 78%;
+        max-width: 300px;
+        scroll-snap-align: start;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .privacy-panel,
+      .panel-card,
+      .feature-card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://asdqwe688812.github.io/roomcheck/">
+        <img class="brand-icon" src="images/app-icon.png" alt="AR Room Scan app icon" width="34" height="34">
+        <span>AR Room Scan</span>
+      </a>
+      <div class="nav-group">
+        <nav class="nav-anchors" aria-label="Page sections">
+          <a href="#screenshots">Screenshots</a>
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#support">Support</a>
+        </nav>
+        <nav class="nav-legal" aria-label="Legal documents">
+          <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a>
+          <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="pill-badge">
+              <span class="pill-dot" aria-hidden="true"></span>
+              Built for iPhone · On-Device Sensor Processing
+            </div>
+            <h1>
+              AR Room Scan<br>
+              <span class="hero-gradient">Travel Safety</span>
+            </h1>
+            <p class="hero-subtitle">Hotel Sweep &amp; Overnight Guard</p>
+            <p class="hero-promo">
+              Sweep rooms with 360° AR coverage and panorama mapping, get behind-you approach alerts at desks, check Wi-Fi &amp; lens reflections, and arm an overnight door alarm.
+            </p>
+            <p class="hero-lead">
+              Inspect hotel rooms, rentals, apartments, and workspaces with a practical three-stage toolkit: Check-In Room Sweep, Time-Stamped Camera, and Overnight Door &amp; Approach Guard—crafted natively for iPhone with an adaptive light and darkroom interface.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#screenshots">
+                Explore Screenshots
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#support">Support &amp; FAQ</a>
+            </div>
+            <div class="trust-strip">
+              <span class="trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                No Inspection Cloud Uploads
+              </span>
+              <span class="trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Protected Local Vault
+              </span>
+              <span class="trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                No Account Required
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-deck">
+              <div class="deck-card left">
+                <img src="images/02_quick_check.jpg" alt="One-Tap Quick Check for Wi-Fi, Bluetooth, Magnetic and High-Frequency Audio">
+              </div>
+              <div class="deck-card center">
+                <img src="images/01_ar_room.jpg" alt="360-degree AR Room Scan with Live Spatial Mesh, 12-Sector Radar and 3D Pins">
+              </div>
+              <div class="deck-card right">
+                <img src="images/04_lens_finder.jpg" alt="Lens Finder with 8x Freeze Zoom and High-Contrast Inspection Filters">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">App Screenshots</span>
+          <h2>Built for Every Stage of Your Stay</h2>
+          <p>From check-in spatial sweeps and wireless signal discovery to desk privacy alerts, optical zoom checks, overnight bedside alerts, and protected local vault documentation.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/01_ar_room.jpg" data-lightbox data-caption="360° AR Room Coverage Scan — Live Spatial Mesh, 12-Sector Radar &amp; 3D Pins">
+              <img src="images/01_ar_room.jpg" alt="360° AR Room Scan screenshot" loading="eager">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">01 · Check-In Sweep</div>
+              <h3>360° AR Room Coverage Scan</h3>
+              <p>Live spatial plane/mesh overlays, 12-sector dome radar, 360° panorama view, and 3D pins on fixtures.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/02_quick_check.jpg" data-lightbox data-caption="One-Tap Quick Check — 4-Domain Wi-Fi LAN, BLE, Magnetic &amp; High-Freq Audio">
+              <img src="images/02_quick_check.jpg" alt="One-Tap Quick Check screenshot" loading="lazy">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">02 · Wireless &amp; Sensors</div>
+              <h3>One-Tap Quick Check</h3>
+              <p>Four-dimension overview across local Wi-Fi devices, BLE beacons, magnetic baseline, and 14–22 kHz audio.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/03_approach_guard.jpg" data-lightbox data-caption="Behind-You Approach Guard — On-Device Desk Privacy Alerts with Zero Photos Saved">
+              <img src="images/03_approach_guard.jpg" alt="Behind-You Alert screenshot" loading="lazy">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">03 · Workspace Privacy</div>
+              <h3>Approach &amp; Behind-You Guard</h3>
+              <p>Discreet vibration or chime alerts when someone enters camera view—powered strictly on-device with zero saves.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/04_lens_finder.jpg" data-lightbox data-caption="Lens Finder &amp; 8× Freeze Zoom — Pulsed Flash &amp; High-Contrast Inspection Filters">
+              <img src="images/04_lens_finder.jpg" alt="Lens Finder 8x Freeze Zoom screenshot" loading="lazy">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">04 · Optical Inspection</div>
+              <h3>Lens Finder &amp; 8× Freeze Loupe</h3>
+              <p>Pulsed flash modes, color contrast filters, and 8× freeze-frame zoom to inspect subtle glass reflections manually.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/05_night_guard.jpg" data-lightbox data-caption="Bedside Door Alarm &amp; Voice Privacy Shield — Keep-Awake Motion Siren &amp; Sleep Soundscapes">
+              <img src="images/05_night_guard.jpg" alt="Overnight Door Alarm and Voice Privacy Shield screenshot" loading="lazy">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">05 · Overnight Guard</div>
+              <h3>Door Alarm &amp; Voice Shield</h3>
+              <p>Dimmed keep-awake bedside motion/vibration siren paired with background sleep soundscapes and voice masking.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" style="margin:0;">
+            <a class="shot-media" href="images/06_vault_clue.jpg" data-lightbox data-caption="Protected Local Vault — Watermarked &amp; Raw Dual Copy with Local SHA-256 Digest">
+              <img src="images/06_vault_clue.jpg" alt="Protected Local Vault and Time-Stamped Reference Photo screenshot" loading="lazy">
+            </a>
+            <figcaption class="shot-caption">
+              <div class="shot-step">06 · On-Device Archive</div>
+              <h3>Time-Stamped Local Vault</h3>
+              <p>Watermarked date/time copies alongside unmodified originals verified by a local SHA-256 integrity hash.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Illustrative interface previews. Actual sensor readings vary by iPhone hardware, network configuration, and physical environment.</p>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section id="features" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Key Features</span>
+          <h2>A Practical Three-Stage Inspection Toolkit</h2>
+          <p>Combining visual coverage mapping, line-of-sight proximity alerts, local wireless discovery, and physical sensor utilities in one native utility for iPhone.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>1. 360° AR Room Coverage Scan</h3>
+            </div>
+            <ul>
+              <li>Track room coverage with live AR spatial plane/mesh overlays, a 12-sector progress radar, and a 360° panorama view so blind spots and corners are not overlooked.</li>
+              <li>Drop spatial pins on fixtures worth a closer manual look and review a clear room layout map.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3>2. Approach &amp; Behind-You Guard</h3>
+            </div>
+            <ul>
+              <li>Place your iPhone on a café table, office desk, or hotel nightstand facing an entryway to receive discreet vibration or chime alerts when a person enters direct camera view.</li>
+              <li>Powered strictly by on-device computer vision—no photos or video frames are ever saved or transmitted.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              </div>
+              <h3>3. One-Tap Quick Check &amp; Wireless Discovery</h3>
+            </div>
+            <ul>
+              <li>Run a fast four-dimension overview covering local Wi-Fi devices &amp; security, nearby Bluetooth signal strength, ambient magnetic baseline, and 14–22 kHz high-frequency audio spectrum.</li>
+              <li>Use the 3-second unplug signal check to see which wall outlet powers an unfamiliar networked device, or scan a Wi-Fi list screenshot when guest networks isolate devices.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+              </div>
+              <h3>4. Optical, Infrared &amp; Physical Inspection Tools</h3>
+            </div>
+            <ul>
+              <li><strong>Lens Finder:</strong> Pulsed flash modes, color contrast filters, and 8× freeze-frame zoom to help spot tiny glass reflections manually.</li>
+              <li><strong>Physical Tools:</strong> Infrared Light Check (varies by iPhone lens IR-cut filter; front lens recommended for 850nm), 3× Mirror Gap Ruler, Zero-Tare Magnetometer, 14–22 kHz Spectrum View, and 12 Checklists.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card wide">
+            <div class="feature-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              </div>
+              <h3>5. Time-Stamped Reference Camera &amp; Overnight Door Alarm</h3>
+            </div>
+            <ul>
+              <li>Capture objective reference photos stamped with the local date and time alongside an unmodified original file verified by a local SHA-256 integrity digest.</li>
+              <li>Keep the dimmed bedside Door Alarm open overnight for motion/vibration siren alerts, paired with background-capable sleep soundscapes and an acoustic voice-masking shield.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Privacy & Responsible Design -->
+    <section id="privacy" class="block">
+      <div class="container">
+        <div class="privacy-panel">
+          <div class="section-head" style="margin-bottom: 24px;">
+            <span class="section-eyebrow">Local Privacy &amp; Responsible Design</span>
+            <h2>Your Inspection Records Never Leave Your iPhone</h2>
+            <p>Built from the ground up for on-device sensor processing, transparent hardware boundaries, and responsible use in every space.</p>
+          </div>
+
+          <div class="privacy-grid">
+            <div class="privacy-tile">
+              <h3>Protected Local Vault</h3>
+              <p>Saved inspection logs and reference media stay in a protected local vault on your device, with biometric Face ID / Touch ID lock and one-tap wipe.</p>
+            </div>
+            <div class="privacy-tile">
+              <h3>Sensitive Space Safeguards</h3>
+              <p>Photo/video capture, in-app snapshots, and Behind-You Alert are automatically disabled in Public Restroom and Gym &amp; Locker scenarios.</p>
+            </div>
+            <div class="privacy-tile">
+              <h3>No Account · No Cloud</h3>
+              <p>Camera feeds, AR room maps, wireless scan results, motion readings, and audio spectra are processed locally—never uploaded to developer servers.</p>
+            </div>
+          </div>
+
+          <div class="disclaimer-box" role="note" aria-label="Important Note">
+            <div class="disclaimer-title">Important Note</div>
+            <p>
+              This app highlights observable optical, wireless, magnetic, and motion signs worth inspecting manually. Sensor readings are objective reference aids only and do not confirm hidden devices or offer guarantees about any space. Overnight Door Alarm is an auxiliary travel motion alert and not a certified security or life-safety device. Only scan networks you own or are authorized to use, and comply with all applicable local privacy and recording laws.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscriptions & Support / FAQ -->
+    <section id="support" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Support &amp; Subscriptions</span>
+          <h2>Help Center, Plans &amp; Legal Information</h2>
+          <p>Need assistance with AR Room Scan, subscriptions, or privacy inquiries? Find quick answers below or reach the developer directly.</p>
+        </div>
+
+        <div class="support-grid">
+          <div class="panel-card">
+            <h3>Subscription Information</h3>
+            <ul>
+              <li>Core local tools (12 Scenario Checklists, Guided Wizard, 3× Mirror Gap Ruler, Zero-Tare Magnetometer, and Gentle Rain) remain free, with complimentary trial uses on metered tools.</li>
+              <li><strong>Pro</strong> unlocks full AR Room Scan, Lens Finder, Behind-You Alert (Approach Guard), 3-Second Unplug Signal Check, Bluetooth Direction Finder, Overnight Door Alarm, Acoustic Voice Shield, unlimited sessions, 15s stamped clips, and PDF/ZIP exports.</li>
+              <li>Auto-renewable plans (<strong>Weekly Pro</strong> / <strong>Annual Pro</strong>) display local currency pricing dynamically inside the app via StoreKit prior to purchase, charge your Apple Account at purchase or trial end, and renew unless canceled at least 24 hours before period end in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong>. Unused trial time is forfeited upon subscribing.</li>
+            </ul>
+            <div class="contact-strip">
+              <div class="contact-line">
+                <span>Developer Support Email</span>
+                <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>
+              </div>
+              <div class="contact-line">
+                <span>Privacy Policy</span>
+                <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">View Privacy Policy &rarr;</a>
+              </div>
+              <div class="contact-line">
+                <span>Terms of Use (User Agreement)</span>
+                <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">View Terms of Use &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Frequently Asked Questions</h3>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>How do I manage or cancel a subscription?</summary>
+                <p>Open <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> and select AR Room Scan (step-by-step instructions are also in the app under <strong>Settings &gt; Manage Subscription</strong>). Deleting the app does not cancel an active subscription.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I request a billing refund?</summary>
+                <p>All App Store purchases and subscriptions are billed and processed directly by Apple. You can submit refund requests at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I delete my local inspection history and photos?</summary>
+                <p>Delete individual records inside the <strong>Vault</strong> tab, wipe everything at once via <strong>Settings &gt; Delete All Local History &amp; Photos</strong>, or uninstall the app to remove its local sandbox immediately.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>Why does the app ask for Local Network, Camera, or optional Location?</summary>
+                <p>Permissions are requested only when you open the matching tool and are processed locally on your iPhone. Optional Location is requested solely if you tap "Show Wi-Fi Name" to read the current SSID via iOS—GPS coordinates are never collected or stored.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span>&copy; 2026 AR Room Scan. Independent utility for iPhone.</span>
+        <div class="footer-links">
+          <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a>
+          <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use</a>
+          <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>
+        </div>
+      </div>
+      <p class="footer-trademark">
+        Apple, iPhone, iOS, App Store, Face ID, Touch ID, and StoreKit are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Wi-Fi is a trademark of Wi-Fi Alliance. Bluetooth is a registered trademark of Bluetooth SIG, Inc. AR Room Scan is an independent utility and is not affiliated with, sponsored by, or endorsed by Apple Inc., Wi-Fi Alliance, or Bluetooth SIG, Inc.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Progressive-enhancement Lightbox (works gracefully without JS via direct links) -->
+  <dialog id="lightbox" class="lightbox" aria-label="Screenshot preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <button id="lightbox-close" class="lightbox-close" type="button">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var dialog = document.getElementById("lightbox");
+      var img = document.getElementById("lightbox-img");
+      var caption = document.getElementById("lightbox-caption");
+      var closeBtn = document.getElementById("lightbox-close");
+      if (!dialog || typeof dialog.showModal !== "function") return;
+
+      document.querySelectorAll("[data-lightbox]").forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          img.src = link.getAttribute("href");
+          img.alt = link.getAttribute("data-caption") || "";
+          caption.textContent = link.getAttribute("data-caption") || "";
+          dialog.showModal();
+        });
+      });
+
+      closeBtn.addEventListener("click", function () {
+        dialog.close();
+      });
+
+      dialog.addEventListener("click", function (e) {
+        if (e.target === dialog) dialog.close();
+      });
+    })();
+  </script>
+</body>
+</html>

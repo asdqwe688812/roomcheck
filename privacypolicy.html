@@ -7,6 +7,7 @@
   <meta name="description" content="Privacy Policy for AR Room Scan. On-device optical, spatial, wireless, motion, and acoustic inspection utility.">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">
+  <link rel="icon" type="image/png" href="images/app-icon.png">
   <style>
     :root {
       --bg: #f5f6f8;
@@ -652,7 +653,7 @@
             <h3><span class="subcard-tag">(5)</span> Motion Sensors, Call State &amp; Biometric Privacy Lock</h3>
             <ul>
               <li>Gyroscope, accelerometer, and magnetometer readings are processed locally on your device. Overnight Door Alarm runs as a keep-awake bedside guard while the dimmed screen stays open in the foreground.</li>
-              <li>Standard iOS call-state observation (CallKit <code>CXCallObserver</code>, non-VoIP) is used strictly locally in memory so audible Sleep Soundscapes or alarm audio yield gracefully during an active phone call. The App never accesses phone numbers, call history, or call audio.</li>
+              <li>Standard iOS call-state observation (CallKit <code>CXCallObserver</code>, non-VoIP) is used strictly locally in memory inside Overnight Door Alarm to detect when an active cellular or system phone call is in progress so handling the phone during a call does not trigger a false door-motion siren (Sleep Soundscapes and Acoustic Voice Shield rely solely on standard <code>AVAudioSession</code> interruption handling). The App never accesses phone numbers, call history, or call audio.</li>
               <li>Optional Privacy Lock invokes system authentication (LocalAuthentication: Face ID, Touch ID, or device passcode). The App never accesses biometric data.</li>
             </ul>
           </div>

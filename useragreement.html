@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Terms of Use (User Agreement) — AR Room Scan</title>
+  <meta name="description" content="Terms of Use and User Agreement for AR Room Scan, including license scope, disclaimer, subscriptions, and Apple App Store terms.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://asdqwe688812.github.io/roomcheck/useragreement.html">
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --text: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --accent: #0071e3;
+      --accent-hover: #005bb5;
+      --accent-soft: rgba(0, 113, 227, 0.08);
+      --accent-border: rgba(0, 113, 227, 0.22);
+      --warn: #b45309;
+      --warn-soft: rgba(217, 119, 6, 0.08);
+      --warn-border: rgba(217, 119, 6, 0.28);
+      --nav-bg: rgba(255, 255, 255, 0.82);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 28px rgba(15, 23, 42, 0.06);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d11;
+        --surface: #141820;
+        --surface-subtle: #1a202c;
+        --text: #f3f4f6;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #252d3b;
+        --border-strong: #334155;
+        --accent: #3898ff;
+        --accent-hover: #60a5fa;
+        --accent-soft: rgba(56, 152, 255, 0.14);
+        --accent-border: rgba(56, 152, 255, 0.30);
+        --warn: #fbbf24;
+        --warn-soft: rgba(251, 191, 36, 0.10);
+        --warn-border: rgba(251, 191, 36, 0.28);
+        --nav-bg: rgba(11, 13, 17, 0.82);
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+        --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 650;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0071e3, #0f766e);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 113, 227, 0.25);
+    }
+
+    .nav-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-subtle);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-link {
+      font-size: 13.5px;
+      font-weight: 550;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 7px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px 36px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      font-weight: 750;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 22px;
+      color: var(--text-secondary);
+      font-size: 15.5px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 14px;
+      font-weight: 550;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 26px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 8px 18px;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 4px 0;
+    }
+
+    .toc-list a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .toc-num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 650;
+      color: var(--accent);
+      min-width: 22px;
+    }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 36px 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    section.clause {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.clause:last-child {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    .clause-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .clause-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clause h2 {
+      margin: 0;
+      font-size: 19px;
+      line-height: 1.35;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .clause p {
+      margin: 0 0 14px;
+      color: var(--text-secondary);
+    }
+
+    .clause p:last-child {
+      margin-bottom: 0;
+    }
+
+    .clause ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .clause li {
+      margin-bottom: 10px;
+    }
+
+    .clause li:last-child {
+      margin-bottom: 0;
+    }
+
+    .clause strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .subcard-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .subcard {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .subcard.callout-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+    }
+
+    .subcard h3 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      font-weight: 680;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .subcard-tag {
+      color: var(--accent);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .subcard.callout-warn .subcard-tag {
+      color: var(--warn);
+    }
+
+    .subcard p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+
+    .subcard p:last-child {
+      margin-bottom: 0;
+    }
+
+    .subcard ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    .subcard li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .legal-notice {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      color: var(--text);
+      font-size: 14.5px;
+      line-height: 1.72;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      margin-top: 14px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .contact-row span.label {
+      font-weight: 650;
+      color: var(--text);
+      min-width: 230px;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 28px auto 0;
+      padding: 0 4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner {
+        padding: 10px 14px;
+        flex-wrap: wrap;
+      }
+
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      .hero {
+        padding: 24px 20px;
+      }
+
+      .toc {
+        padding: 18px 20px;
+      }
+
+      .doc-card {
+        padding: 6px 20px 22px;
+      }
+
+      .subcard,
+      .legal-notice {
+        padding: 15px 16px;
+      }
+
+      .contact-row span.label {
+        min-width: 0;
+      }
+    }
+
+    @media print {
+      .topbar, .toc {
+        display: none;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .hero, .doc-card, .subcard, .legal-notice {
+        box-shadow: none;
+        border-color: #d1d5db;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://asdqwe688812.github.io/roomcheck/">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span>AR Room Scan</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal documents">
+        <a class="nav-link" href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a>
+        <a class="nav-link active" href="https://asdqwe688812.github.io/roomcheck/useragreement.html" aria-current="page">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="badge">Legal Documentation</div>
+      <h1>Terms of Use (User Agreement)</h1>
+      <p class="hero-subtitle">AR Room Scan — End-User License, Auxiliary Reference Disclaimer &amp; Subscription Terms</p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">2026-12-11</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact Email</span>
+          <span class="meta-value"><a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Related Document</span>
+          <span class="meta-value"><a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a></span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <div class="toc-title">Contents</div>
+      <ol class="toc-list">
+        <li><a href="#section-1"><span class="toc-num">1.</span>Acceptance of Terms &amp; Acknowledgement</a></li>
+        <li><a href="#section-2"><span class="toc-num">2.</span>Scope of License &amp; Third-Party Terms Compliance</a></li>
+        <li><a href="#section-3"><span class="toc-num">3.</span>Auxiliary Reference Tool &amp; No-Guarantee Disclaimer</a></li>
+        <li><a href="#section-4"><span class="toc-num">4.</span>Lawful &amp; Authorized Use Restrictions</a></li>
+        <li><a href="#section-5"><span class="toc-num">5.</span>Subscriptions, Free Trials, Billing &amp; Withdrawal</a></li>
+        <li><a href="#section-6"><span class="toc-num">6.</span>Mandatory Apple App Store Terms</a></li>
+        <li><a href="#section-7"><span class="toc-num">7.</span>Intellectual Property &amp; Trademark Notice</a></li>
+        <li><a href="#section-8"><span class="toc-num">8.</span>Limitation of Liability</a></li>
+        <li><a href="#section-9"><span class="toc-num">9.</span>Governing Law &amp; Severability</a></li>
+        <li><a href="#section-10"><span class="toc-num">10.</span>Developer Contact Information</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc-card">
+      <section id="section-1" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">1</span>
+          <h2>Acceptance of Terms &amp; Acknowledgement</h2>
+        </div>
+        <p>
+          By downloading, installing, or using AR Room Scan ("the App" or "Licensed Application"), you agree to be bound by these Terms of Use ("Terms" or "User Agreement") together with our Privacy Policy:
+          <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">https://asdqwe688812.github.io/roomcheck/privacypolicy.html</a>.
+        </p>
+        <p>
+          If you do not agree to these Terms, do not download or use the App.
+        </p>
+        <p>
+          <strong>Acknowledgement:</strong> You and the Developer acknowledge that these Terms are concluded strictly between you and the independent Developer of AR Room Scan (contact email: <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>) only, and NOT with Apple Inc. ("Apple"). The Developer, not Apple, is solely responsible for the Licensed Application and its content.
+        </p>
+      </section>
+
+      <section id="section-2" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">2</span>
+          <h2>Scope of License &amp; Third-Party Terms Compliance</h2>
+        </div>
+        <p>
+          Subject to these Terms and the Usage Rules set forth in the Apple Media Services Terms and Conditions, the Developer grants you a limited, non-exclusive, non-transferable, revocable license to use the Licensed Application for personal, lawful purposes on Apple-branded iPhone devices that you own or control.
+        </p>
+        <p>
+          <strong>Third-Party Terms:</strong> You must comply with all applicable third-party terms of agreement when using the App, including your wireless data carrier agreement, internet service provider (ISP) acceptable-use policies, and any hotel, short-term rental, or workplace guest Wi-Fi terms of service.
+        </p>
+      </section>
+
+      <section id="section-3" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">3</span>
+          <h2>Auxiliary Reference Tool &amp; No-Guarantee Disclaimer</h2>
+        </div>
+
+        <div class="subcard-list">
+          <div class="subcard">
+            <h3><span class="subcard-tag">(1)</span> Manual Inspection Reference Only</h3>
+            <p>
+              The App is an auxiliary physical, optical, and local wireless inspection aid. All outputs—including optical reflection markers, infrared light previews, AR spatial coverage maps and panoramas, Behind-You Alert notifications, local Wi-Fi/Bluetooth device lists, hotspot screenshot text matches, magnetic readings, 14–22 kHz audio frequency spectra, and Door Alarm triggers—are objective reference indicators intended solely to assist your own manual physical inspection.
+            </p>
+          </div>
+
+          <div class="subcard callout-warn">
+            <h3><span class="subcard-tag">(2)</span> No Confirmation or Guarantee</h3>
+            <p>
+              <strong>THE APP DOES NOT CONFIRM THE PRESENCE OR ABSENCE OF HIDDEN CAMERAS, MICROPHONES, RECORDERS, OR TRACKING DEVICES, AND PROVIDES NO GUARANTEE OR CERTIFICATION REGARDING ANY ROOM, PROPERTY, VEHICLE, OR WORKSPACE.</strong> Powered-off, non-networked, optically shielded, or concealed devices may not produce signals detectable by smartphone hardware.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(3)</span> Technical &amp; Physical Boundaries</h3>
+            <ul>
+              <li>AR Room Scan assists manual coverage using live AR spatial plane/mesh markers, 12-sector progress guidance, 360-degree panorama stitching, and 3D pins to help reduce overlooked blind spots; it does not see through walls or automatically detect hidden lenses behind surfaces.</li>
+              <li>Infrared Light Check effectiveness varies by iPhone camera IR-cut filter attenuation. The front camera generally has a weaker IR filter and is recommended for ~850nm near-infrared emitters; 940nm invisible infrared LEDs are typically not visible on iPhone camera sensors.</li>
+              <li>Behind-You Alert (Approach Guard) remains off until you explicitly tap Start and operates only while the App remains open in the active foreground with an unobstructed camera line of sight and sufficient ambient lighting. No photos, videos, or event logs are saved, and camera processing stops immediately if you lock your device or switch apps.</li>
+              <li>Acoustic Voice Shield generates local ambient masking sound (300Hz–3.4kHz voice band) to reduce nearby speech intelligibility; it cannot prevent or detect through-wall or electronic eavesdropping.</li>
+              <li>Overnight Door Alarm operates as a keep-awake bedside motion/vibration guard while the App's dimmed screen stays open in the foreground. It is an auxiliary travel motion alert and is not a certified intrusion alarm, physical lock, or life-safety device. Background audio is used strictly for user-started audible Sleep Soundscapes and Acoustic Voice Shield.</li>
+              <li>Protected Local Vault stores saved inspection logs and media locally on your iPhone without uploading them to developer servers.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-4" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">4</span>
+          <h2>Lawful &amp; Authorized Use Restrictions</h2>
+        </div>
+        <p>
+          You agree to use the App strictly in compliance with all applicable laws:
+        </p>
+        <ul>
+          <li><strong>Authorized Networks Only:</strong> You may run local Wi-Fi discovery and network checks strictly on networks you own or have explicit permission to use (such as your home network or a guest network provided for your stay). Unauthorized scanning or probing of third-party networks is strictly prohibited.</li>
+          <li><strong>Respect for Others' Privacy:</strong> You must never use the App to stalk, surveil, harass, record, or photograph any person without lawful consent.</li>
+          <li><strong>Sensitive Public Spaces &amp; Shutter Laws:</strong> Using photo/video capture, in-app snapshots, or visual Behind-You Alert monitoring in the "Public Restroom" and "Gym &amp; Locker" scenarios is prohibited and automatically disabled in the App. You must comply with all mandatory regional regulations governing camera shutter sounds and local recording laws.</li>
+        </ul>
+      </section>
+
+      <section id="section-5" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">5</span>
+          <h2>Auto-Renewable Subscriptions, Free Trials, Billing &amp; Right of Withdrawal</h2>
+        </div>
+        <p>
+          Core local tools (12 Scenario Checklists, Guided Wizard, 3x Mirror Gap Ruler, Zero-Tare Magnetometer, and Gentle Rain) remain free, and limited complimentary tries are offered for metered inspection tools (including One-Tap Quick Check, Lens Finder, AR Room Scan, Wi-Fi Check, Infrared Check, and Timestamp Reference Camera). Unlimited inspection sessions and Pro features require an optional auto-renewable subscription ("Weekly Pro" and "Annual Pro"):
+        </p>
+
+        <div class="subcard-list">
+          <div class="subcard">
+            <h3><span class="subcard-tag">(1)</span> Billing</h3>
+            <p>
+              Payment is charged to your Apple Account upon confirmation of purchase, or at the conclusion of an eligible introductory free trial period if offered. Local currency prices are displayed dynamically inside the App via StoreKit 2 prior to purchase.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(2)</span> Automatic Renewal</h3>
+            <p>
+              Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the end of the current billing period. Your Apple Account will be charged for renewal within 24 hours prior to the end of the current period.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(3)</span> Management &amp; Cancellation</h3>
+            <p>
+              You may manage or cancel your subscription at any time in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> (step-by-step instructions are also shown under <strong>Settings &gt; Manage Subscription</strong> inside the App). Deleting the App does not automatically cancel an active subscription.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(4)</span> Free Trials &amp; Refunds</h3>
+            <p>
+              Any unused portion of a free trial period, if offered, is forfeited when you purchase a subscription. All billing and refund requests are handled directly by Apple at:
+              <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">https://reportaproblem.apple.com</a>.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(5)</span> EEA / EU &amp; UK Consumers — 14-Day Statutory Right of Withdrawal</h3>
+            <p>
+              If you are a consumer residing in the European Economic Area (EEA), European Union, or the United Kingdom, any applicable 14-day statutory right of withdrawal (cooling-off period) for digital subscriptions purchased through the App Store is administered directly by Apple, as the merchant of record, in accordance with the Apple Media Services Terms and Conditions. You may exercise withdrawal and request a refund through Apple Support or at
+              <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">https://reportaproblem.apple.com</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-6" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">6</span>
+          <h2>Mandatory Apple App Store Terms</h2>
+        </div>
+
+        <div class="subcard-list">
+          <div class="subcard">
+            <h3><span class="subcard-tag">(1)</span> Maintenance and Support</h3>
+            <p>
+              The Developer is solely responsible for providing maintenance and support services for the Licensed Application as required under applicable law. Apple has no obligation whatsoever to furnish any maintenance and support services with respect to the Licensed Application.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(2)</span> Warranty</h3>
+            <p>
+              To the maximum extent permitted by applicable law, the Licensed Application is provided "AS IS" and "AS AVAILABLE." If the Licensed Application fails to conform to any applicable statutory warranty that cannot be disclaimed, you may notify Apple, and Apple will refund the purchase price (if any) for the Licensed Application; to the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever, and any other claims, losses, liabilities, damages, costs, or expenses attributable to any failure to conform to any warranty will be the Developer's sole responsibility.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(3)</span> Product Claims</h3>
+            <p>
+              The Developer, not Apple, is responsible for addressing any claims of yours or any third party relating to the Licensed Application or your possession and/or use thereof, including: (i) product liability claims; (ii) any claim that the Licensed Application fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection, privacy, or similar legislation.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(4)</span> Intellectual Property Rights</h3>
+            <p>
+              In the event of any third-party claim that the Licensed Application or your possession and use of it infringes a third party's intellectual property rights, the Developer, not Apple, will be solely responsible for the investigation, defense, settlement, and discharge of any such intellectual property infringement claim.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(5)</span> Legal Compliance (Export &amp; Sanctions)</h3>
+            <p>
+              You represent and warrant that (i) you are not located in a country subject to a U.S. Government embargo or designated by the U.S. Government as a "terrorist supporting" country; and (ii) you are not listed on any U.S. Government list of prohibited or restricted parties.
+            </p>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(6)</span> Third-Party Beneficiary</h3>
+            <p>
+              Apple and Apple's subsidiaries are third-party beneficiaries of these Terms, and upon your acceptance of these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary thereof.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-7" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">7</span>
+          <h2>Intellectual Property &amp; Trademark Non-Affiliation Notice</h2>
+        </div>
+        <p>
+          All original code, visual layouts, 3D visuals, synthesized audio textures, icons, and documentation in the App are protected by copyright and intellectual property laws. You may not copy, modify, reverse-engineer, decompile, or redistribute the App except as expressly permitted by applicable law.
+        </p>
+        <p>
+          <strong>Trademark Attribution &amp; SSID Pattern Matching Non-Affiliation:</strong> Apple, iPhone, iOS, App Store, Face ID, Touch ID, and StoreKit are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Wi-Fi is a trademark of Wi-Fi Alliance. Bluetooth is a registered trademark of Bluetooth SIG, Inc. Any third-party brand, protocol, or device-category keywords matched locally during optional Wi-Fi hotspot screenshot inspection or Bonjour service display are used strictly as neutral, descriptive technical references to help users identify familiar consumer hardware. AR Room Scan is an independent utility and is not affiliated with, sponsored by, or endorsed by Apple Inc., Wi-Fi Alliance, Bluetooth SIG, Inc., or any hardware or network vendor.
+        </p>
+      </section>
+
+      <section id="section-8" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">8</span>
+          <h2>Limitation of Liability</h2>
+        </div>
+        <div class="legal-notice">
+          TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR RELIANCE DAMAGES ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE APP OR ANY INSPECTION READING OR ALERT. NOTHING IN THESE TERMS LIMITS LIABILITY THAT CANNOT BE LAWFULLY EXCLUDED UNDER MANDATORY CONSUMER LAW.
+        </div>
+      </section>
+
+      <section id="section-9" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">9</span>
+          <h2>Governing Law &amp; Severability</h2>
+        </div>
+        <p>
+          Subject to any mandatory consumer protection statutes in your country or region of residence (including the EEA, EU, and UK), these Terms are governed by applicable law without regard to conflict-of-law principles that would deprive consumers of mandatory local statutory protections. If any provision of these Terms is held invalid or unenforceable by a court of competent jurisdiction, that provision will be enforced to the maximum extent permissible and the remaining provisions will remain in full force and effect.
+        </p>
+      </section>
+
+      <section id="section-10" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">10</span>
+          <h2>Developer Contact Information</h2>
+        </div>
+        <p>
+          All end-user questions, complaints, or claims with respect to the Licensed Application should be directed to:
+        </p>
+        <div class="contact-box">
+          <div class="contact-row">
+            <span class="label">Developer</span>
+            <span>Independent Developer — AR Room Scan</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">Contact Email</span>
+            <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Privacy Policy</span>
+            <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">https://asdqwe688812.github.io/roomcheck/privacypolicy.html</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Terms of Use (User Agreement)</span>
+            <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">https://asdqwe688812.github.io/roomcheck/useragreement.html</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 AR Room Scan. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="https://asdqwe688812.github.io/roomcheck/">Legal Home</a>
+        <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a>
+        <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

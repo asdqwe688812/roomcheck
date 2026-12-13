@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Privacy Policy — AR Room Scan</title>
+  <meta name="description" content="Privacy Policy for AR Room Scan. On-device optical, spatial, wireless, motion, and acoustic inspection utility.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --text: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --accent: #0071e3;
+      --accent-hover: #005bb5;
+      --accent-soft: rgba(0, 113, 227, 0.08);
+      --accent-border: rgba(0, 113, 227, 0.22);
+      --success: #0f766e;
+      --success-soft: rgba(15, 118, 110, 0.08);
+      --success-border: rgba(15, 118, 110, 0.24);
+      --nav-bg: rgba(255, 255, 255, 0.82);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 28px rgba(15, 23, 42, 0.06);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d11;
+        --surface: #141820;
+        --surface-subtle: #1a202c;
+        --text: #f3f4f6;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #252d3b;
+        --border-strong: #334155;
+        --accent: #3898ff;
+        --accent-hover: #60a5fa;
+        --accent-soft: rgba(56, 152, 255, 0.14);
+        --accent-border: rgba(56, 152, 255, 0.30);
+        --success: #2dd4bf;
+        --success-soft: rgba(45, 212, 191, 0.10);
+        --success-border: rgba(45, 212, 191, 0.28);
+        --nav-bg: rgba(11, 13, 17, 0.82);
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+        --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 650;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0071e3, #0f766e);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 113, 227, 0.25);
+    }
+
+    .nav-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-subtle);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-link {
+      font-size: 13.5px;
+      font-weight: 550;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 7px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px 36px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      font-weight: 750;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 22px;
+      color: var(--text-secondary);
+      font-size: 15.5px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 14px;
+      font-weight: 550;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .summary-card {
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      border-radius: var(--radius-lg);
+      padding: 22px 26px;
+      margin-bottom: 24px;
+    }
+
+    .summary-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--success);
+    }
+
+    .summary-card p {
+      margin: 0;
+      color: var(--text);
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 26px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 8px 18px;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 4px 0;
+    }
+
+    .toc-list a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .toc-num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 650;
+      color: var(--accent);
+      min-width: 18px;
+    }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 36px 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    section.clause {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.clause:last-child {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    .clause-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .clause-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clause h2 {
+      margin: 0;
+      font-size: 19px;
+      line-height: 1.35;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .clause p {
+      margin: 0 0 14px;
+      color: var(--text-secondary);
+    }
+
+    .clause p:last-child {
+      margin-bottom: 0;
+    }
+
+    .clause ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .clause li {
+      margin-bottom: 10px;
+    }
+
+    .clause li:last-child {
+      margin-bottom: 0;
+    }
+
+    .clause strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .subcard-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .subcard {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .subcard h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      font-weight: 680;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .subcard-tag {
+      color: var(--accent);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .subcard ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .subcard li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .contact-box {
+      margin-top: 16px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .contact-row span.label {
+      font-weight: 650;
+      color: var(--text);
+      min-width: 230px;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 28px auto 0;
+      padding: 0 4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner {
+        padding: 10px 14px;
+        flex-wrap: wrap;
+      }
+
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      .hero {
+        padding: 24px 20px;
+      }
+
+      .summary-card,
+      .toc {
+        padding: 18px 20px;
+      }
+
+      .doc-card {
+        padding: 6px 20px 22px;
+      }
+
+      .subcard {
+        padding: 15px 16px;
+      }
+
+      .contact-row span.label {
+        min-width: 0;
+      }
+    }
+
+    @media print {
+      .topbar, .toc {
+        display: none;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .hero, .doc-card, .summary-card, .subcard {
+        box-shadow: none;
+        border-color: #d1d5db;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://asdqwe688812.github.io/roomcheck/">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span>AR Room Scan</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal documents">
+        <a class="nav-link active" href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html" aria-current="page">Privacy Policy</a>
+        <a class="nav-link" href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="badge">Legal Documentation</div>
+      <h1>Privacy Policy</h1>
+      <p class="hero-subtitle">AR Room Scan — On-Device Spatial, Optical, Wireless &amp; Physical Inspection Utility</p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">2026-12-11</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact Email</span>
+          <span class="meta-value"><a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Related Document</span>
+          <span class="meta-value"><a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use (User Agreement)</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="summary-card" role="note" aria-label="Summary of On-Device Inspection Privacy">
+      <h2 class="summary-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        Summary of On-Device Inspection Privacy
+      </h2>
+      <p>
+        AR Room Scan ("the App") processes camera frames, AR spatial geometry, local wireless discovery, motion sensor readings, and acoustic spectra on your device. Your inspection logs, room pin maps, reference photos, video clips, and audio signals are never uploaded to developer servers.
+      </p>
+    </div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <div class="toc-title">Contents</div>
+      <ol class="toc-list">
+        <li><a href="#section-1"><span class="toc-num">1.</span>Overview &amp; Scope</a></li>
+        <li><a href="#section-2"><span class="toc-num">2.</span>Device Permissions &amp; On-Device Sensor Processing</a></li>
+        <li><a href="#section-3"><span class="toc-num">3.</span>Protected Local Vault, Keychain &amp; Sensitive Space Safeguards</a></li>
+        <li><a href="#section-4"><span class="toc-num">4.</span>Data Retention &amp; One-Tap Deletion</a></li>
+        <li><a href="#section-5"><span class="toc-num">5.</span>Subscriptions &amp; Apple StoreKit</a></li>
+        <li><a href="#section-6"><span class="toc-num">6.</span>International Privacy Rights</a></li>
+        <li><a href="#section-7"><span class="toc-num">7.</span>Policy Updates &amp; Contact Information</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc-card">
+      <section id="section-1" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">1</span>
+          <h2>Overview &amp; Scope</h2>
+        </div>
+        <p>
+          The App is operated by the independent developer of AR Room Scan (contact email: <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>) as a local on-device spatial, optical, wireless, and physical inspection utility.
+        </p>
+        <ul>
+          <li><strong>No Account Required:</strong> You do not need to create an account or provide your name, phone number, or email address to use the App.</li>
+          <li><strong>Local Inspection Content:</strong> Camera feeds, AR room maps, wireless scan results, motion readings, and reference media created during inspections are processed and stored locally on your device.</li>
+          <li><strong>App Store Privacy Disclosure:</strong> If our data practices or integrated service components change in future releases, we will update this Privacy Policy and the corresponding App Store Privacy nutrition labels prior to release.</li>
+        </ul>
+      </section>
+
+      <section id="section-2" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">2</span>
+          <h2>Device Permissions &amp; On-Device Sensor Processing</h2>
+        </div>
+        <p>
+          System permissions are requested only when you open a corresponding feature, and sensor data is processed locally on your device:
+        </p>
+
+        <div class="subcard-list">
+          <div class="subcard">
+            <h3><span class="subcard-tag">(1)</span> Camera &amp; AR Spatial Tracking</h3>
+            <ul>
+              <li>Used locally for optical glint inspection, low-light infrared light checks, 3x mirror gap alignment, live AR spatial plane/mesh overlay and 360-degree panorama coverage visualization, and user-initiated date/time-stamped reference photos or 15-second silent clips.</li>
+              <li><strong>Behind-You Alert (Approach Guard):</strong> Remains off in standby until you explicitly tap Start, and uses on-device Apple Vision bounding-box checks strictly in volatile memory while the screen is active in the foreground to alert when a person enters unobstructed camera view. No face recognition, biometric templates, photos, frames, videos, or event logs are ever saved or transmitted, and the camera stops immediately when the App leaves the foreground.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(2)</span> Local Network, Connectivity Probes &amp; Optional Location</h3>
+            <ul>
+              <li>Local Network access is used on your device to discover active devices on your currently connected Wi-Fi subnet, run the 3-second unplug signal check, and compare repeat overnight check-ins on the same local IPv4 /24 subnet (repeat-stay comparison uses local subnet snapshots only, never GPS location).</li>
+              <li>Optional Location permission is requested only when you explicitly tap "Show Wi-Fi Name" inside a Wi-Fi check screen, and is used strictly on-device via iOS NEHotspotNetwork to display the current Wi-Fi network name (SSID) and encryption status. Your geographic coordinates are never collected, logged, stored, or transmitted.</li>
+              <li><strong>Standard Apple Connectivity Probes &amp; StoreKit:</strong> When you run the Wi-Fi Security Check (or check network connectivity), the App performs standard lightweight reachability checks against Apple's standard endpoints (<code>captive.apple.com</code> for captive-portal detection and <code>www.apple.com</code> for TLS reachability verification). Network connectivity is also used for Apple StoreKit 2 subscription synchronization and loading published Privacy Policy and Terms of Use documents. No inspection files or media are sent in these requests.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(3)</span> Bluetooth</h3>
+            <ul>
+              <li>Used strictly in the foreground to measure nearby wireless peripheral signal strength (RSSI) for proximity and direction-finding assistance.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(4)</span> Microphone</h3>
+            <ul>
+              <li>Processed strictly in real-time volatile memory to visualize the 14–22 kHz high-frequency audio spectrum (with an 18–22 kHz ultrasonic focus band) and to sample a 3-second average ambient decibel level for Acoustic Voice Shield calibration. No voice or audio files are ever recorded, written to disk, or transmitted.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(5)</span> Motion Sensors, Call State &amp; Biometric Privacy Lock</h3>
+            <ul>
+              <li>Gyroscope, accelerometer, and magnetometer readings are processed locally on your device. Overnight Door Alarm runs as a keep-awake bedside guard while the dimmed screen stays open in the foreground.</li>
+              <li>Standard iOS call-state observation (CallKit <code>CXCallObserver</code>, non-VoIP) is used strictly locally in memory so audible Sleep Soundscapes or alarm audio yield gracefully during an active phone call. The App never accesses phone numbers, call history, or call audio.</li>
+              <li>Optional Privacy Lock invokes system authentication (LocalAuthentication: Face ID, Touch ID, or device passcode). The App never accesses biometric data.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <h3><span class="subcard-tag">(6)</span> Photo Library (Add-Only)</h3>
+            <ul>
+              <li>Used only when you explicitly tap "Save to Photos" to export a watermarked reference photo or 15-second video clip. The App cannot read your existing Photo Library.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-3" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">3</span>
+          <h2>Protected Local Vault, Keychain &amp; Sensitive Space Safeguards</h2>
+        </div>
+        <ul>
+          <li><strong>Protected Local Vault:</strong> Saved inspection sessions, room pin maps, and reference media are stored inside your device's protected local app sandbox (<code>LocalVault/</code>) using iOS Data Protection (<code>completeUnlessOpen</code>). We do not upload your Vault to developer servers.</li>
+          <li><strong>On-Device Keychain Quota Counters:</strong> Anonymous local feature-quota counters (used solely to track complimentary trial uses for metered inspection tools) are stored locally in the iOS Keychain restricted to this device only and are not transmitted. These counters contain no personal identifiers.</li>
+          <li><strong>Dual-Copy Reference Integrity:</strong> When you capture a reference photo in permitted scenarios, the App saves a date/time-stamped copy alongside an unmodified raw file with a local SHA-256 integrity digest. Only watermarked copies can be exported to the system Photos library.</li>
+          <li><strong>Sensitive Public Space Restrictions:</strong> In the "Public Restroom" and "Gym &amp; Locker" scenarios, photo capture, video recording, in-app snapshots, and visual Behind-You Alert monitoring are automatically disabled.</li>
+        </ul>
+      </section>
+
+      <section id="section-4" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">4</span>
+          <h2>Data Retention &amp; One-Tap Deletion</h2>
+        </div>
+        <p>
+          All local inspection records remain on your device until you choose to delete them:
+        </p>
+        <ul>
+          <li>Delete individual sessions, door logs, or media items inside the "Vault" tab;</li>
+          <li>Permanently wipe all local sweeps, photos, video clips, and door logs at once via <strong>Settings &gt; Delete All Local History &amp; Photos</strong>; or</li>
+          <li>Uninstall the App from iOS, which immediately deletes its local sandbox (local anonymous Keychain quota counters remain strictly on-device and contain no personal information).</li>
+        </ul>
+      </section>
+
+      <section id="section-5" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">5</span>
+          <h2>Subscriptions &amp; Apple StoreKit</h2>
+        </div>
+        <p>
+          Optional auto-renewable subscriptions ("Weekly Pro" and "Annual Pro") are billed and processed directly by Apple through StoreKit 2 under the Apple Privacy Policy. We never receive or store your payment card numbers, Apple Account credentials, or billing address.
+        </p>
+      </section>
+
+      <section id="section-6" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">6</span>
+          <h2>International Privacy Rights (GDPR / UK GDPR / CCPA / LGPD / APPI / PIPA)</h2>
+        </div>
+        <p>
+          Because your inspection records and reference media are stored locally on your device rather than on developer servers, you retain direct physical possession and control of all local records at all times (including access, export, and instant deletion).
+        </p>
+        <p>
+          If you contact us voluntarily via email (<a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>), your message details are used solely to respond to your inquiry and are deleted upon request.
+        </p>
+        <p>
+          <strong>Children's Privacy:</strong> The App is a general utility not directed at children under 13 (or the minimum applicable age in your jurisdiction), and we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="section-7" class="clause">
+        <div class="clause-header">
+          <span class="clause-num">7</span>
+          <h2>Policy Updates &amp; Contact Information</h2>
+        </div>
+        <p>
+          We may update this Privacy Policy from time to time to reflect product, technical, or regulatory changes and will revise the Effective Date at the top of this document.
+        </p>
+        <div class="contact-box">
+          <div class="contact-row">
+            <span class="label">Contact Email</span>
+            <a href="mailto:asdqwe688812@163.com">asdqwe688812@163.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Privacy Policy URL</span>
+            <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">https://asdqwe688812.github.io/roomcheck/privacypolicy.html</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Terms of Use (User Agreement) URL</span>
+            <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">https://asdqwe688812.github.io/roomcheck/useragreement.html</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 AR Room Scan. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="https://asdqwe688812.github.io/roomcheck/">Legal Home</a>
+        <a href="https://asdqwe688812.github.io/roomcheck/privacypolicy.html">Privacy Policy</a>
+        <a href="https://asdqwe688812.github.io/roomcheck/useragreement.html">Terms of Use</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
